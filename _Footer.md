@@ -1,1 +1,1 @@
-This plugin sucks.
+This plugin sucks. Don't use it.
