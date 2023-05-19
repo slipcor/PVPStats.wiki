@@ -1,1 +1,1 @@
-This plugin sucks. Don't use it.
+Hello
